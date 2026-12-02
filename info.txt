@@ -1,0 +1,3 @@
+More info:
+Il progetto potrebbe/dovrebbe essere espanso aggiungendo la logica di acquisto 
+ma per il momento ritengo che sia abbastanza completo poichè lo scopo iniziale di esso è quello di avere un creativo lato estetico

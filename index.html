@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="it">
+  <head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Distributore</title>
+    <style>@import url('https://fonts.googleapis.com/css2?family=Bitcount+Grid+Single:wght@100..900&family=Pixelify+Sans:wght@400..700&display=swap');</style>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div class="container">
+      <div class="vm">
+        <label class="gif-option">
+          <input type="radio" name="vm" value="vm1" /> <img src="Images/vms/vm1.gif" alt="VM1">               
+        </label>
+
+        <label class="gif-option">
+          <input type="radio" name="vm" value="vm2" /> <img src="Images/vms/vm2.gif" alt="VM2">               </label>
+      </div>
+
+      <div class="wallet">
+        <img id="wallet" src="Images/Wallet/wallet_closed.jpg" width="30%" height="auto">
+        <span id="saldo"></span>
+      </div>
+
+      <div class="menu">
+        <div id="display"></div>
+      </div>
+    </div>
+    <script src="script.js"></script> <!-- posto in fondo al body in modo tale da garantire che tutto il DOM venga caricato ed evitare errori -->
+  </body>
+</html>
+
+
+
+
